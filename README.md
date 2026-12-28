@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Junead. AI developer working in Python, LLMs, RAG and voice AI">
+  <img src="header.svg" width="100%" alt="Hi, I'm Junead. AI developer working in Python, LLMs, RAG and voice AI">
 </p>
 
 I build and ship LLM products: RAG systems, voice agents and workflow automations in Python and FastAPI.
 
 <p align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="UtterNow call flow: caller to Pipecat to Gemini Live to voice tools">
+  <img src="pipeline.svg" width="100%" alt="UtterNow call flow: caller to Pipecat to Gemini Live to voice tools">
 </p>
 
 ## Open source
 
 <p align="center">
-  <a href="https://github.com/infiniflow/ragflow/pull/24046"><img src="assets/ragflow.svg" width="49%" alt="RAGFlow PR #24046, merged"></a>
-  <a href="https://github.com/keras-team/keras/pull/21784"><img src="assets/keras.svg" width="49%" alt="Keras PR #21784, merged"></a>
+  <a href="https://github.com/infiniflow/ragflow/pull/24046"><img src="ragflow.svg" width="49%" alt="RAGFlow PR #24046, merged"></a>
+  <a href="https://github.com/keras-team/keras/pull/21784"><img src="keras.svg" width="49%" alt="Keras PR #21784, merged"></a>
 </p>
 
 ## Projects
@@ -26,7 +26,7 @@ I build and ship LLM products: RAG systems, voice agents and workflow automation
 ## Toolbox
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Python, FastAPI, PostgreSQL, RAG, LangGraph, AI agents, FAISS, ChromaDB, Docker and more">
+  <img src="skills.svg" width="100%" alt="Python, FastAPI, PostgreSQL, RAG, LangGraph, AI agents, FAISS, ChromaDB, Docker and more">
 </p>
 
 ## Say hello
