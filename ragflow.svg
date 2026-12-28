@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" role="img" aria-label="RAGFlow PR 24046, merged: fixed renamed or duplicated S3 documents">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}.d{animation:b 1.8s ease-in-out infinite}@keyframes b{50%{opacity:.25}}.s{stroke-dasharray:60 340;animation:s 3.5s linear infinite}@keyframes s{to{stroke-dashoffset:-400}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#3fb950"/></linearGradient></defs>
+<rect x="1" y="1" width="418" height="166" rx="14" fill="#0d1117" stroke="#30363d"/>
+<line x1="22" y1="3" x2="398" y2="3" class="s" stroke="#a371f7" stroke-width="2"/>
+<text x="22" y="40" font-size="20" font-weight="700" fill="#f0f6fc">RAGFlow</text>
+<rect x="306" y="21" width="92" height="28" rx="14" fill="#8957e5"/><circle class="d" cx="324" cy="35" r="4" fill="#fff"/><text x="336" y="40" font-size="13" font-weight="600" fill="#fff">Merged</text>
+<text class="m" x="22" y="66" font-size="12" fill="#58a6ff">PR #24046 · Dec 2026</text>
+<text x="22" y="96" font-size="13.5" fill="#c9d1d9">Fixed S3 documents showing up renamed or</text><text x="22" y="116" font-size="13.5" fill="#c9d1d9">duplicated after moving to the Go connector.</text>
+<text class="m" x="22" y="148" font-size="11.5" fill="#8b949e">Go · S3 · tests · +206 / −67</text></svg>
